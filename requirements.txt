@@ -1,0 +1,19 @@
+torch>=2.1
+torchvision>=0.16
+timm>=0.9
+albumentations>=1.4
+numpy
+pandas
+pillow
+scikit-learn
+
+# eval
+statsmodels        # test de McNemar
+fvcore             # FLOPs et nombre de params
+
+grad-cam           # pytorch-grad-cam (Grad-CAM, Grad-CAM++)
+
+matplotlib
+seaborn
+tqdm
+jupyter
